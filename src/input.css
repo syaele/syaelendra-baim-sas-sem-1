@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+  --font-nunito: "Nunito Sans", sans-serif;
+  --font-caveat: "Caveat", cursive;
+}
