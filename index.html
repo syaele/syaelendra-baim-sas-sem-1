@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>sas</title>
     <link rel="stylesheet" href="src/output.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
@@ -16,7 +17,9 @@
 
   <body class="bg-gray-50">
 
-    <nav class="flex justify-between items-center px-8 py-5 bg-blue-950">
+    <nav
+      class="flex flex-col sm:flex-row justify-between items-center gap-4 px-5 md:px-8 py-5 bg-blue-950"
+    >
       <h1 class="text-2xl font-bold text-white">
         sma <span class="text-white">AL-FITYAN</span>
       </h1>
@@ -28,79 +31,87 @@
       </div>
     </nav>
 
-    <header>
-      <div>
-        <img
-          src="./src/Gedung Modern dalam Suasana Senja.png"
-          class="absolute w-400 h-150 object-cover"
-          alt=""
-        />
-      </div>
+    <header class="relative">
+      <img
+        src="./src/Gedung Modern dalam Suasana Senja.png"
+        class="absolute w-full h-full object-cover"
+        alt=""
+      />
 
-      <div class="p-40 relative">
-        <h1 class="text-7xl text-white font-jakarta font-extrabold">
-          PEKAN KREASI <br />
+      <div class="relative px-6 py-24 md:px-16 md:py-40">
+        <h1
+          class="text-4xl sm:text-5xl md:text-7xl text-white font-jakarta font-extrabold"
+        >
+          CLASS MEETING <br />
           SMA AL-FITYAN
         </h1>
+
         <h4 class="pt-10 text-white font-nunito">17 - 19 Desember 2026</h4>
         <h4 class="text-white font-nunito">Lapangan Sekolah</h4>
+
         <button
-          class="w-35 h-10 rounded-2xl font-nunito text-[14px] bg-blue-950 text-white"
+          class="w-35 h-10 mt-3 rounded-2xl font-nunito text-[14px] bg-blue-950 text-white"
         >
           Daftar Sekarang
         </button>
       </div>
     </header>
 
-    <section class="flex justify-center pt-40">
-      <h1 class="text-3xl font-jakarta font-extrabold">
-        Rangkaian Acara Menarik
+    <section class="flex justify-center text-center pt-24 md:pt-40 px-4">
+      <h1 class="text-2xl pr-30 md:text-3xl font-jakarta font-extrabold">
+        Rangkaian Acara
       </h1>
     </section>
 
-    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 p-5 pt-20">
+    <section
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-5 pt-12 md:pt-20"
+    >
       <div class="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-md">
         <div
-          class="flex size-12 shrink-0 items-center justify-center rounded-full bg-blue-950 text-2xl text-white"
+          class="flex size-12 items-center justify-center rounded-full text-2xl text-white"
         >
           🎵
         </div>
+
         <div class="flex-1">
-          <h3 class="font-bold text-blue-950">Lomba Seni & Kreativitas</h3>
+          <h3 class="font-bold text-blue-950">Lomba Design poster</h3>
           <p class="text-xs text-gray-600">
-            Tunjukkan bakatmu dalam berbagai bidang seni!
+            Tunjukkan bakatmu dalam bidang design
           </p>
         </div>
+
         <span class="text-blue-950">➜</span>
       </div>
 
       <div class="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-md">
         <div
-          class="flex size-12 items-center justify-center rounded-full bg-blue-950 text-2xl text-white"
+          class="flex size-12 items-center justify-center rounded-full text-2xl text-white"
         >
           🏃
         </div>
+
         <div class="flex-1">
-          <h3 class="font-bold text-blue-950">Turnamen Olahraga</h3>
+          <h3 class="font-bold text-blue-950">Turnamen Lari</h3>
           <p class="text-xs text-gray-600">
-            Raih kemenangan dalam berbagai cabang olahraga!
+            adu kecepatan dan stamina mu 
           </p>
         </div>
+
         <span class="text-blue-950">➜</span>
       </div>
 
       <div class="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-md">
         <div
-          class="flex size-12 shrink-0 items-center justify-center rounded-full bg-blue-950 text-2xl text-white"
+          class="flex size-12 items-center justify-center rounded-full text-2xl text-white"
         >
           👥
         </div>
+
         <div class="flex-1">
-          <h3 class="font-bold text-blue-950">Bazaar & Expo</h3>
-          <p class="text-xs text-gray-600">
-            Jelajahi berbagai stand menarik dari siswa/i!
-          </p>
+          <h3 class="font-bold text-blue-950">Bazaar</h3>
+          <p class="text-xs text-gray-600">Jelajahi berbagai stand menarik</p>
         </div>
+
         <span class="text-blue-950">➜</span>
       </div>
     </section>
@@ -119,19 +130,18 @@
         <div>
           <h3 class="mb-4 text-lg font-bold">Quick Links</h3>
 
-          <ul class="text-sm text-gray-300">
-            <li><a href="#" class="text-white">Beranda</a></li>
-            <li><a href="#" class="text-white">Tentang</a></li>
-            <li><a href="#" class="text-white">Kontak</a></li>
+          <ul class="text-sm text-gray-300 space-y-2">
+            <li><a href="#" class="text-white">Home</a></li>
+            <li><a href="#" class="text-white">About</a></li>
+            <li><a href="#" class="text-white">Contact</a></li>
           </ul>
         </div>
-        
+      </div>
+
       <div
-        class="mx-auto mt-10 max-w-7xl border-gray-400/50 pt-5 text-center"
+        class="mx-auto mt-10 max-w-7xl border-t border-gray-400/50 pt-5 text-center"
       >
-        <p class="text-sm text-gray-300">
-          © 2026 SMA AL-FITYAN.
-        </p>
+        <p class="text-sm text-gray-300">© 2026 SMA AL-FITYAN.</p>
       </div>
     </footer>
   </body>
